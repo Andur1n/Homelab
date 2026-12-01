@@ -55,7 +55,7 @@ The next step would be to set the DNS servers for the switch. This is mainly nee
 
 That pretty much sums it up. If you want the exact details of the config you can find this in the link below.
 
-**Config Link:**
+**[Config Link](https://github.com/Andur1n/Homelab/blob/main/Switch/Mikrotik%20CRS112-8P-4S-IN/currentconfig.rsc)**
 
 ## RouterOS 6 vs 7 - Side Note
 
