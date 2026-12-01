@@ -33,7 +33,7 @@ This phase focuses on building a solid networking foundation. The goal is to pro
 
 ### Devices in this phase:
 - ~~[**Cisco Catalyst 3750 Switch**](https://github.com/Andur1n/Homelab/blob/main/Switch/README.md)~~
-- [**Mikrotik - CRS112-8P-4S-IN**]
+- [**Mikrotik - CRS112-8P-4S-IN**](https://github.com/Andur1n/Homelab/blob/main/Switch/Mikrotik%20CRS112-8P-4S-IN/Readme.md)
 - [**Raspberry Pi** running **Pi-hole**](https://github.com/Andur1n/Homelab/blob/main/Pi-Hole/README.md)
 - [**ThinkCentre M720q**](https://github.com/Andur1n/Homelab/blob/main/Firewall/README.md) with an additional **Intel I210 NIC**, functioning as a **pfSense firewall**
 
