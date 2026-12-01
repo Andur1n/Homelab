@@ -32,7 +32,7 @@ To set up VLAN's on a Mikrotik 100 series you would need to take the following 2
   1. Assign the port to the respective VLAN - In Winbox under `Switch` -> `VLAN` -> `VLAN` (tab) you would need to set up the VLAN ID's and assign the ports that are going to be a member of this VLAN.
   2. Set the Egress VLAN Tag - In Winbox under `Switch` -> `VLAN` -> `Eg. VLAN Tag` you will need to set what ports need their traffic tagging with a VLAN tag. This is mainly for access points and trunk/uplink ports.
 
-The one thing I needed to keep in mind here as well is that the CRS112 has 2 CPU's built-in. 1 for computing and 1 for switching. You need to assign the switch CPU to the VLAN's you want to manage the switch from to allow layer 3 discovery.
+The one thing I needed to keep in mind here as well is that the CRS112 uses a switch chip for hardware switching and a CPU for RouterOS processing. You need to assign the switch CPU to the VLAN's you want to manage the switch from to allow layer 3 discovery.
 
 One of the next steps is that we will need to set the IP address of the switch to one on the management VLAN. We do this in Winbox via `IP` -> `Addresses`. We create a new address here with the below details
 
