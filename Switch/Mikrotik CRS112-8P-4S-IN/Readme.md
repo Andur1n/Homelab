@@ -4,8 +4,6 @@
 
 After further review of the Cisco Switch I decided that a change was needed. Although the Cisco 3750 was great value for money (picked it up for £30.00) it was simply too loud and only had FastEthernet ports capped at 100Mbps.
 
----
-
 ## Hardware
 
 I'm writing this part a little bit from a future perspective. As I started a new role back in May of 2026 at a local MSP I got introduced by my new job to Mikrotik networking gear with the promise that it does everything Cisco does but miles cheaper.
@@ -59,15 +57,11 @@ That pretty much sums it up. If you want the exact details of the config you can
 
 **Config Link:**
 
----
-
 ## RouterOS 6 vs 7 - Side Note
 
 I was considering to upgrade the switch from RouterOS 6 to 7 as a good habit would be to always run this on the latest version. I couldn't have been farther from the truth here.
 
 As the CRS112 is quite a lightweight switch it's generally recommended to keep the switch running on RouterOS 6 as this is currently still on longterm support with Mikrotik with no EOL date.
-
----
 
 ## 🏁 Conclusion
 
