@@ -59,8 +59,9 @@ That pretty much sums it up. If you want the exact details of the config you can
 
 **Config Link:**
 
+---
 
-### RouterOS 6 vs 7 - Side Note
+## RouterOS 6 vs 7 - Side Note
 
 I was considering to upgrade the switch from RouterOS 6 to 7 as a good habit would be to always run this on the latest version. I couldn't have been farther from the truth here.
 
@@ -77,7 +78,6 @@ I've currently already got all the ports (excluding the SFP ports) in use so mig
 Genuinely I've been impressed by the device and it's definitely become one of my favorite parts of the home lab to work with as well as being a great aid to help me at work.
 
 ---
-
 ```
   MMM      MMM       KKK                          TTTTTTTTTTT      KKK
   MMMM    MMMM       KKK                          TTTTTTTTTTT      KKK
